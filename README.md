@@ -49,6 +49,8 @@ B. Drain Characteristics
 6. OBSERVATION
 A. Transfer Characteristics
 S. No.	VGS (V)	VDS (V)	ID (mA)
+<img width="1917" height="437" alt="image" src="https://github.com/user-attachments/assets/479496e3-f4ea-44bf-afb9-2a8e8aad4599" />
+
 1			
 2			
 3			
@@ -60,6 +62,8 @@ S. No.	VGS (V)	VDS (V)	ID (mA)
 Graph: Plot ID vs. VGS for constant VDS.
 B. Drain Characteristics
 S. No.	VDS (V)	VGS (V)	ID (mA)
+<img width="1917" height="455" alt="image" src="https://github.com/user-attachments/assets/8e6e7b83-25f2-4991-b510-118f40dd6738" />
+
 1			
 2			
 3			
